@@ -8,6 +8,7 @@ UE 5.8 survival-horror **CHALK** (2024 Montreal, drug mutates addicts into "Chal
 `az-workspace` (load first) · `agent-and-research-discipline` · `cpp-build-livecoding` · `bp-to-cpp-port` · `unrealclaude-mcp-tools` · `anim-debug-pitfalls` · `az-cpp-utility-tools` · `gasp-parity-reference` · `asset-modification-via-python` · `blender-level-blockout` · `substance-designer-offline-materials` · `unreal-prop-optimization`.
 
 ## ★★★ CURRENT DIRECTION — read first
+- [CryEngine state 2026-11](project_cryengine_state_2026-11.md) — ★★★ the CryEngine port is the ACTIVE line (Unreal repo dormant since 10-04); November work, Artur's decisions, open problems.
 - [Painter MCP](reference_painter_mcp.md) — ★★★ start Start_Painter_MCP_OCIO.cmd; sRGB, one bitmap channel per fill layer.
 - [School floors draft](project_school_floor2_draft.md) — ★★★ v03 10-14; floors 1-3 in one .blend; Blender 5.1.
 - [Window glass variants](project_window_glass_variants.md) — ★★★ Painter variants + Designer graph v13.
@@ -41,6 +42,8 @@ UE 5.8 survival-horror **CHALK** (2024 Montreal, drug mutates addicts into "Chal
 - [MM spine continuity](feedback_mover_spine_search_continuity.md) — ★★★ read before touching spine MM / loop DBs.
 
 ## CryEngine port (C:/CryEngine/AZ)
+- [Two machines ITMPC / ITM](reference_cryengine_two_machines.md) — ★★★ main PC (RTX, ray tracing + DLSS) and AMD PC (FSR); repos, what Git does not carry, journal path and format.
+- [Unattended check recipe](reference_cryengine_unattended_check_recipe.md) — ★★ lock/hold, ib_build, run_game_test, scenario idioms, empty shader cache run.
 - [MCP review](project_cryengine_mcp_review.md) — bridge 2.2.2; snapshot .pyc trap.
 - [GameSDK & anim packs](reference_cryengine_gamesdk_assets.md) — F: Launcher; FP = Char1P/Char3P; GameSDK host verdict.
 - [Build recipe](reference_cryengine_build.md) — cmake commands; dash MSBuild switches; resource.h; IncrediBuild ib_build.py (helper DESKTOP-HNBF0TK, small gain on unity builds).
@@ -61,6 +64,7 @@ UE 5.8 survival-horror **CHALK** (2024 Montreal, drug mutates addicts into "Chal
 - [NetLab learning](project_netlab_learning.md) — ★★★ C:/Projects/NetLab; commented code for Artur.
 
 ## Workflow rules
+- [leftover_limit_unattended_checks](feedback_leftover_limit_unattended_checks.md) — ★★ Artur away with limit left: numbered list, he picks by digits, fix findings at once (2026-11-26); what that leave did not cover.
 - [mechanics_rpg_hooks](feedback_mechanics_rpg_hooks.md) — ★★★ USER RULE: CHALK has RPG elements; mechanics' tunables = base × one RPG layer (AZ Ability System), no hardcoding.
 - [creativity_deep_understanding](feedback_creativity_deep_understanding.md) — ★★★ USER RULE: max creativity + deep understanding; judge through the player's eyes, add missing reactions (no "чурбан").
 - [cryengine_agents_lock_planning](feedback_cryengine_agents_lock_planning.md) — ★★★ CryEngine AZ multi-agent: announce lock minutes/handoffs (PLAN/QUEUE/EXTEND/HANDOFF/TASK); never use another agent's editor/game.
